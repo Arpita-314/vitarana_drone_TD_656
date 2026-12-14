@@ -1,6 +1,4 @@
-"""Independent geometric coverage of declared inspection cells.
-Not proof of visibility, image quality, or physical asset identity.
-"""
+"""Coverage of independently declared inspection cells, not raw-image visibility."""
 import math
 
 def assess(expected, observations, min_quality=.8):
@@ -11,7 +9,6 @@ def assess(expected, observations, min_quality=.8):
         raise ValueError("expected cells must be unique nonempty strings")
     target=set(expected); seen=set()
     for cell,quality in observations:
-        if not math.isfinite(quality) or not 0<=quality<=1:
-            raise ValueError("invalid quality")
+        if not math.isfinite(quality) or not 0<=quality<=1: raise ValueError("invalid quality")
         if cell in target and quality>=min_quality: seen.add(cell)
     return dict(coverage=len(seen)/len(target),expected=len(target),observed=len(seen),missing=sorted(target-seen))

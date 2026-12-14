@@ -1,0 +1,4 @@
+# Research Edition 1.0 candidate
+Run from evidence/: python -m unittest -v; python benchmark.py; python audit.py sample_advanced.csv --tolerance 2; python server.py.
+The CSV API and UI accept optional correlation (-1 to 1), bias_bound (nonnegative), expected_cells (pipe-separated unique IDs), observed_cells (pipe-separated cell:quality pairs). Cell coverage supersedes reported coverage when supplied. Quality threshold is fixed at .8 for this release. All measurement quantities use the same units. The optional fields are supplied by the caller, not independently extracted from imagery. The browser uses the same audit path as the CLI. Local server only.
+Research release, not commercial certification. Real paired inspection data, independent annotations, vendor adapters, browser automation, security review and external replication are outstanding. No claim of world-leading accuracy.
