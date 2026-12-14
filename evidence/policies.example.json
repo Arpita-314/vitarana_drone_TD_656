@@ -1,0 +1,14 @@
+{
+  "geometry": {
+    "unit": "m",
+    "tolerance": 0.1
+  },
+  "spectral": {
+    "unit": "fraction",
+    "tolerance": 0.05
+  },
+  "thermal": {
+    "unit": "degC",
+    "tolerance": 2
+  }
+}
