@@ -1,0 +1,4 @@
+asset_id,measurement,reference,measurement_sigma,reference_sigma,coverage,correlation,bias_bound,expected_cells,observed_cells
+A,50.2,50,.1,.1,1,.2,.1,a|b,a:1|b:.9
+B,55,50,.1,.1,1,0,.2,a|b,a:1|b:1
+C,52,50,.5,.1,1,0,.3,a|b,a:1

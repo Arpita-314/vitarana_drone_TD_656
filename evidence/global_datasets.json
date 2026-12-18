@@ -1,0 +1,134 @@
+[
+  {
+    "country": "US",
+    "id": "usgs-spectral",
+    "modality": "spectral",
+    "url": "https://doi.org/10.5066/P14FFHW5",
+    "reference": "ground spectrometer",
+    "priority": "P0",
+    "status": "catalogued_only",
+    "license_status": "review_required",
+    "raw_files_inspected": false
+  },
+  {
+    "country": "US",
+    "id": "usgs-marsh",
+    "modality": "geometry",
+    "url": "https://doi.org/10.5066/P19TLXVG",
+    "reference": "GPS checkpoints",
+    "priority": "P0",
+    "status": "catalogued_only",
+    "license_status": "review_required",
+    "raw_files_inspected": false
+  },
+  {
+    "country": "GB",
+    "id": "eurosdr",
+    "modality": "geometry",
+    "url": "https://zenodo.org/records/8309679",
+    "reference": "independent checkpoints",
+    "priority": "P0",
+    "status": "catalogued_only",
+    "license_status": "review_required",
+    "raw_files_inspected": false
+  },
+  {
+    "country": "NL",
+    "id": "wageningen",
+    "modality": "spectral",
+    "url": "https://odjar.org/article/view/16317",
+    "reference": "field spectrometer",
+    "priority": "P0",
+    "status": "catalogued_only",
+    "license_status": "review_required",
+    "raw_files_inspected": false
+  },
+  {
+    "country": "DE",
+    "id": "sandhausen",
+    "modality": "geometry",
+    "url": "https://doi.org/10.1594/PANGAEA.949228",
+    "reference": "terrestrial laser scans",
+    "priority": "P0",
+    "status": "catalogued_only",
+    "license_status": "review_required",
+    "raw_files_inspected": false
+  },
+  {
+    "country": "GB",
+    "id": "hyperdrone",
+    "modality": "spectral",
+    "url": "https://catalogue.ceda.ac.uk/uuid/e0f6a223220d463ea7a5d2a7520000cf/",
+    "reference": "field radiometry and uncertainty",
+    "priority": "P0",
+    "status": "catalogued_only",
+    "license_status": "review_required",
+    "raw_files_inspected": false
+  },
+  {
+    "country": "DK",
+    "id": "dtu-pv",
+    "modality": "thermal",
+    "url": "https://www.indatlas.com/datasets/dtu-pv-drone-irt/",
+    "reference": "irradiance and altitude; independent temperature reference unconfirmed",
+    "priority": "P1",
+    "status": "catalogued_only",
+    "license_status": "review_required",
+    "raw_files_inspected": false
+  },
+  {
+    "country": "CH",
+    "id": "heig-vd",
+    "modality": "geometry",
+    "url": "https://huggingface.co/datasets/heig-vd-geo/scop-datasets",
+    "reference": "ground points; held-out status unconfirmed",
+    "priority": "P1",
+    "status": "catalogued_only",
+    "license_status": "review_required",
+    "raw_files_inspected": false
+  },
+  {
+    "country": "CA",
+    "id": "nrcan",
+    "modality": "annotations",
+    "url": "https://open.canada.ca/data/en/dataset/15c99460-599b-423a-90e0-1af8a4f81913",
+    "reference": "manual tree coordinates and labels",
+    "priority": "P1",
+    "status": "catalogued_only",
+    "license_status": "review_required",
+    "raw_files_inspected": false
+  },
+  {
+    "country": "IN",
+    "id": "impact",
+    "modality": "context",
+    "url": "https://sarvendranath.in/multistage-paddy-crop-data/",
+    "reference": "field records",
+    "priority": "P2",
+    "status": "catalogued_only",
+    "license_status": "review_required",
+    "raw_files_inspected": false
+  },
+  {
+    "country": "LK",
+    "id": "paddy-spad",
+    "modality": "proxy",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11101735/",
+    "reference": "SPAD proxy, not direct nitrogen concentration",
+    "priority": "P1",
+    "status": "catalogued_only",
+    "license_status": "review_required",
+    "raw_files_inspected": false
+  },
+  {
+    "country": "JP",
+    "id": "okutama",
+    "modality": "annotations",
+    "url": "https://www.okutama-segmentation.org/",
+    "reference": "semantic labels",
+    "priority": "P2",
+    "status": "catalogued_only",
+    "license_status": "review_required",
+    "raw_files_inspected": false
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "spectral": {
+    "doi": "10.5066/P14FFHW5",
+    "item": "682b85aad4be024992ebd701",
+    "license": "CC0-1.0",
+    "site": "South Dakota",
+    "session": "2023-07-18 noon",
+    "status": "metadata verified; files not inspected"
+  },
+  "geo": {
+    "doi": "10.5066/P19TLXVG",
+    "site": "Marsh Island, Massachusetts",
+    "session": "2025-03-11",
+    "reference_filename": "2025009FA_MI_Mar_GPS_Emlid_RS3_checkpoints.csv",
+    "status": "metadata verified; files not inspected; check individual terms"
+  }
+}

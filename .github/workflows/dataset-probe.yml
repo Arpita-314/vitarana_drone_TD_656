@@ -1,0 +1,19 @@
+name: Public dataset metadata probe
+on:
+  push:
+    paths:
+      - 'evidence/acquire.py'
+      - '.github/workflows/dataset-probe.yml'
+permissions:
+  contents: read
+jobs:
+  zenodo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python evidence/acquire.py 8309679 > eurosdr-manifest.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eurosdr-manifest
+          path: eurosdr-manifest.json

@@ -1,0 +1,4 @@
+asset_id,measurement,reference,measurement_sigma,reference_sigma,coverage
+A,50.2,50,.1,.1,1
+B,55,50,.1,.1,1
+C,52,50,.5,.1,.9
